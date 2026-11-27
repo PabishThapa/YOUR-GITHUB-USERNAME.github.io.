@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d13">
+  <meta name="description" content="Sign in to Pabish Thapa's portfolio using Google, Facebook, GitHub, or a phone number.">
+  <meta name="author" content="Pabish Jung Thapa">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sign in | Pabish Jung Thapa">
+  <meta property="og:description" content="Sign in with Google, Facebook, GitHub, or a phone number.">
+  <meta property="og:image" content="profile.jpg.jpeg">
+  <title>Sign in | Pabish Jung Thapa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="auth.css">
+  <script src="script.js" defer></script>
+  <script type="module" src="auth-page.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Pabish Thapa home">
+        <span class="brand-mark"><img src="profile.jpg.jpeg" alt=""></span><span>PABISH THAPA</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="sign-in.html" aria-current="page">Sign in</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false" title="Switch color theme">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          <span class="theme-label" id="theme-label">Light mode</span>
+        </button>
+        <a class="button button-primary auth-nav-cta" href="contact.html">Let’s talk <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="auth-main" id="main-content">
+    <section class="auth-layout" aria-labelledby="auth-title">
+      <div class="auth-intro">
+        <span class="eyebrow">YOUR ACCOUNT</span>
+        <h1 id="auth-title">Welcome<br><span>back.</span></h1>
+        <p>Choose a sign-in method. Your portfolio stays public; signing in is optional.</p>
+        <div class="auth-photo">
+          <img src="profile.jpg.jpeg" alt="Pabish Thapa">
+          <div><strong>Pabish Thapa</strong><span>WEB DEVELOPER · POKHARA, NEPAL</span></div>
+        </div>
+      </div>
+
+      <div class="auth-card">
+        <div id="auth-not-configured" class="setup-notice" role="status">
+          <span class="setup-icon" aria-hidden="true">!</span>
+          <div><strong>One-time setup needed</strong><p>Social sign-in can use Firebase’s no-cost authentication tier. Create a Firebase project, enable the three providers, and add its web app settings to <code>firebase-config.js</code>.</p></div>
+        </div>
+
+        <div id="auth-choices" class="auth-choices">
+          <p class="auth-label">CONTINUE WITH</p>
+          <button class="provider-button" type="button" data-provider="google" disabled>
+            <span class="provider-icon provider-google" aria-hidden="true">G</span><span>Continue with Google</span><span class="provider-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button class="provider-button" type="button" data-provider="facebook" disabled>
+            <span class="provider-icon provider-facebook" aria-hidden="true">f</span><span>Continue with Facebook</span><span class="provider-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button class="provider-button" type="button" data-provider="github" disabled>
+            <svg class="provider-icon provider-github" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.75-1.32-3.75-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.63 1.22 3.27.93.1-.72.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.06 1.15a10.64 10.64 0 0 1 5.57 0c2.12-1.44 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.62 5.23-5.11 5.51.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg><span>Continue with GitHub</span><span class="provider-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <p class="auth-feedback" id="auth-feedback" role="status" aria-live="polite">Create a Firebase project and add its web app config to enable sign-in.</p>
+
+        <section class="signed-in-panel" id="signed-in-panel" hidden>
+          <span class="signed-in-check" aria-hidden="true">✓</span>
+          <h2>You’re signed in.</h2>
+          <p id="signed-in-identity"></p>
+          <button class="button" id="sign-out" type="button">Sign out</button>
+        </section>
+
+        <details class="setup-steps" id="setup-steps">
+          <summary>Set up free social sign-in</summary>
+          <ol>
+            <li>At <a href="https://console.firebase.google.com/" target="_blank" rel="noopener noreferrer">Firebase Console</a>, create a project and add a web app. The Spark plan is the no-cost starting option.</li>
+            <li>In <strong>Authentication → Sign-in method</strong>, enable Google, Facebook, and GitHub.</li>
+            <li>For Facebook and GitHub, create their free developer OAuth apps. Copy each callback URL shown by Firebase into the matching provider settings, then enter the provider app ID and secret in Firebase Console only.</li>
+            <li>From your Firebase web app settings, copy <code>apiKey</code>, <code>authDomain</code>, <code>projectId</code>, and <code>appId</code> into <code>firebase-config.js</code>.</li>
+            <li>Add your deployed website domain under <strong>Authentication → Settings → Authorized domains</strong>.</li>
+          </ol>
+          <p>Firebase web config values are public identifiers. Never put provider client secrets, passwords, or service-account keys in website files. Sign-in is optional; the portfolio remains public.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span id="current-year"></span> Pabish Jung Thapa</p>
+      <nav class="social-links" aria-label="Social links">
+        <a href="https://www.instagram.com/pabish_thapa/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">Instagram</a>
+        <a href="https://www.facebook.com/PabishThapa.011" target="_blank" rel="noopener noreferrer" aria-label="Facebook profile">Facebook</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
